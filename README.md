@@ -4,7 +4,7 @@ Computer Science co-op student at **Dalhousie University** building full-stack w
  
 - 🎓 B.C.S. in Applied Computer Science (Co-op), Dalhousie University
 - 🧑‍💼 President, Faculty of Computer Science Society
-- 💜 Member & Volunteer, Dalhousie Women in Tech Society
+- 🤖 Member, The AI Collective (Halifax) · 💜 Member & Volunteer, Dalhousie Women in Tech Society
 - 🔍 Looking for a **co-op term** starting **May 2027**
  
 ## 🛠️ Tech I work with
@@ -18,9 +18,16 @@ Computer Science co-op student at **Dalhousie University** building full-stack w
  
 | Project | What it does | Built with |
 |---|---|---|
-| [ROME](https://github.com/oginga/ROME) | Classroom engagement platform for quizzes, live quiz games and word clouds | React, Node.js, Express, MongoDB |
-| [Habit & Expense Tracker](https://github.com/oginga/habit-expense-tracker) | Tracks habits and spending with automatic streaks and interactive charts | React, Express, SQLite, Recharts |
-| StudySpotDal | Live occupancy tracker for 27 study areas in Dalhousie's Killam Library | Power Automate, Power BI, SharePoint |
+| [Fraud Detection Dashboard](https://github.com/anneoginga/fraud-detection-dashboard) | End-to-end fraud detection pipeline: synthetic transaction data, feature engineering, a LightGBM classifier tuned for class imbalance, and a Streamlit dashboard for risk triage | Python, pandas, scikit-learn, LightGBM, Streamlit, Plotly |
+| [Habit & Expense Tracker](https://github.com/anneoginga/habit-expense-tracker) | Tracks habits and spending with automatic streaks and interactive charts | React, Express, SQLite, Recharts |
+| [Family Feud Game](https://github.com/anneoginga/gamenight-showdown) | Survey-style party game for online game nights, with team face-offs, strikes, steals, bonus rounds, Fast Money and a separate game board tab for screen-sharing | HTML, CSS, JavaScript |
+ 
+## 👥 Team projects
+ 
+| Project | What it does | My role |
+|---|---|---|
+| **ROME** | Classroom engagement platform for quizzes, live quiz games and word clouds (React, Node.js, Express, MongoDB) | Full-stack developer |
+| **StudySpotDal** | Live occupancy tracker for 27 study areas in Dalhousie's Killam Library (Power Automate, Power BI, SharePoint) | Designed the form and data structure; managed the Scrum backlog for a six-person team |
  
 ## 📫 Get in touch
  
